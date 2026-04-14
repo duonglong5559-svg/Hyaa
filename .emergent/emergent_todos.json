@@ -1,0 +1,46 @@
+[
+  {
+    "content": "Phase 1: POC - Fetch Binance data (klines + order book) for BTC/ETH/SOL/DOGE",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: POC - Compute technical indicators (RSI, MACD, BB, EMA)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: POC - Price Action + ICT/SMC + Wyckoff analysis",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: POC - Signal engine with confidence scoring",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: POC - Basic backtest and win rate report",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 1: Fix POC until all tests pass",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: Design agent for UI guidelines",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 2: Backend - FastAPI + MongoDB + Signal Engine",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Frontend - Dashboard + Charts + Signals UI",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: All user stories covered in Development",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: End to End Testing using Testing Agent",
+    "status": "pending"
+  }
+]
